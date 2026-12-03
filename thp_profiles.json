@@ -1,3 +1,122 @@
 {
-  "profiles": []
+  "remoteBaseUrl": "https://raw.githubusercontent.com/hopdaica/jx-auto-config/main/",
+  "profiles": [
+    {
+      "gameId": 999001,
+      "menuThanhThiGoc": "thµnh thÞ th«n trÊn",
+      "menuLuyenCongGoc": "khu vùc luyÖn c«ng",
+      "menuLuyenCongCoBan": "LuyÖn C«ng C¬ B¶n|khu vùc luyÖn c«ng",
+      "menuHoatDong": "Khu vùc ho¹t|thµnh thÞ th«n trÊn",
+      "entries": [
+        {
+          "kind": "lv",
+          "levelBracket": 20,
+          "mapIds": [
+            19,
+            7,
+            179
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 30,
+          "mapIds": [
+            193,
+            145,
+            170,
+            92,
+            22,
+            4,
+            6,
+            77
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 40,
+          "mapIds": [
+            21,
+            167,
+            23,
+            5
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 50,
+          "mapIds": [
+            182,
+            164,
+            38,
+            42,
+            24
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 60,
+          "mapIds": [
+            79,
+            56,
+            166,
+            114,
+            69,
+            94,
+            180
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 70,
+          "mapIds": [
+            319,
+            123,
+            206,
+            72,
+            169
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 80,
+          "mapIds": [
+            224,
+            320,
+            201,
+            10,
+            143,
+            151,
+            181,
+            198,
+            199,
+            202,
+            203,
+            204,
+            205,
+            207
+          ]
+        },
+        {
+          "kind": "sinh_tu",
+          "mapId": 355,
+          "menu": "Sinh Tö|Khu vùc ho¹t|thµnh thÞ th«n trÊn",
+          "pos": ""
+        },
+        {
+          "kind": "special",
+          "mapIds": [
+            926,
+            927,
+            928,
+            929,
+            930,
+            931,
+            932
+          ],
+          "menu": "ThÊt Thµnh|Khu vùc ho¹t|thµnh thÞ th«n trÊn",
+          "pos": ""
+        }
+      ]
+    }
+  ]
 }
