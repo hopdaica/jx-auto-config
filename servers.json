@@ -7,5 +7,14 @@
     "process": "game.exe",
     "flag": null,
     "enabled": true
+  },
+  {
+    "domain": "kiemhiepchinhtong.vn",
+    "name": "B¶o VËt",
+    "gameId": "999002",
+    "option": null,
+    "process": "game.exe",
+    "flag": null,
+    "enabled": true
   }
 ]
