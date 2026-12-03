@@ -1,3 +1,11 @@
-{
-  "servers": []
-}
+[
+  {
+    "domain": "jx-hoainiem.net",
+    "name": "B¶o VËt",
+    "gameId": "999001",
+    "option": null,
+    "process": "game.exe",
+    "flag": null,
+    "enabled": true
+  }
+]
