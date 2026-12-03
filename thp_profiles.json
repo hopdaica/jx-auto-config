@@ -119,11 +119,11 @@
       ]
     },
     {
-      "gameId": 999002,
-      "menuThanhThiGoc": "Th«n trÊn",
-      "menuLuyenCongGoc": "n¬i luyÖn c«ng",
-      "menuLuyenCongCoBan": "n¬i luyÖn c«ng",
-      "menuHoatDong": "Tham gia ho¹t ®éng",
+      "gameId": 999003,
+      "menuThanhThiGoc": "Th«n trang",
+      "menuLuyenCongGoc": "B¶n ®å cÊp 8x",
+      "menuLuyenCongCoBan": "B¶n ®å cÊp 8x",
+      "menuHoatDong": "",
       "entries": [
         {
           "kind": "lv",
@@ -220,19 +220,19 @@
             324,
             325
           ],
-          "menu": "Tèng Kim|Tham gia ho¹t ®éng",
+          "menu": "Tèng Kim|",
           "pos": "POS|49330,101942,phe Tèng (T)|50240,98720,phe Kim (K)"
         },
         {
           "kind": "special",
           "mapId": 336,
-          "menu": "Phong L¨ng §é|Tham gia ho¹t ®éng",
+          "menu": "Phong L¨ng §é|",
           "pos": ""
         },
         {
           "kind": "special",
           "mapId": 984,
-          "menu": "L¨ng Mé TÇn Thñy|Tham gia ho¹t ®éng",
+          "menu": "L¨ng Mé TÇn Thñy|",
           "pos": ""
         }
       ]
