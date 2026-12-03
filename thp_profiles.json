@@ -117,6 +117,125 @@
           "pos": ""
         }
       ]
+    },
+    {
+      "gameId": 999002,
+      "menuThanhThiGoc": "Th«n trÊn",
+      "menuLuyenCongGoc": "n¬i luyÖn c«ng",
+      "menuLuyenCongCoBan": "n¬i luyÖn c«ng",
+      "menuHoatDong": "Tham gia ho¹t ®éng",
+      "entries": [
+        {
+          "kind": "lv",
+          "levelBracket": 20,
+          "mapIds": [
+            19,
+            7,
+            179
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 30,
+          "mapIds": [
+            193,
+            145,
+            170,
+            92,
+            22,
+            4,
+            6,
+            77
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 40,
+          "mapIds": [
+            21,
+            167,
+            23,
+            5
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 50,
+          "mapIds": [
+            182,
+            164,
+            38,
+            42,
+            24
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 60,
+          "mapIds": [
+            79,
+            56,
+            166,
+            114,
+            69,
+            94,
+            180
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 70,
+          "mapIds": [
+            319,
+            123,
+            206,
+            72,
+            169
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 80,
+          "mapIds": [
+            224,
+            320,
+            201,
+            10,
+            143,
+            151,
+            181,
+            198,
+            199,
+            202,
+            203,
+            204,
+            205,
+            207
+          ]
+        },
+        {
+          "kind": "special",
+          "mapIds": [
+            323,
+            324,
+            325
+          ],
+          "menu": "ChiÕn Tr­êng Tèng Kim|Tham gia ho¹t ®éng",
+          "pos": ""
+        },
+        {
+          "kind": "special",
+          "mapId": 336,
+          "menu": "Phong L¨ng §é|Tham gia ho¹t ®éng",
+          "pos": ""
+        },
+        {
+          "kind": "special",
+          "mapId": 984,
+          "menu": "L¨ng Mé TÇn Thñy|Tham gia ho¹t ®éng",
+          "pos": ""
+        }
+      ]
     }
   ]
 }
