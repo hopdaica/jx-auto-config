@@ -1,17 +1,17 @@
 [
   {
-    "domain": "jx-hoainiem.net",
+    "domain": "volam-vietnam.net",
     "name": "B¶o VËt",
-    "gameId": "999001",
+    "gameId": "999002",
     "option": null,
     "process": "game.exe",
     "flag": null,
     "enabled": true
   },
   {
-    "domain": "volam-vietnam.net",
+    "domain": "jx-hoainiem.net",
     "name": "B¶o VËt",
-    "gameId": "999002",
+    "gameId": "999001",
     "option": null,
     "process": "game.exe",
     "flag": null,
