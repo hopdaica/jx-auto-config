@@ -156,7 +156,7 @@
       "menuThanhThiGoc": "thµnh thÞ th«n trÊn",
       "menuLuyenCongGoc": "khu vùc luyÖn c«ng",
       "menuLuyenCongCoBan": "LuyÖn C«ng C¬ B¶n|khu vùc luyÖn c«ng",
-      "menuHoatDong": "Khu vùc ho¹t|thµnh thÞ th«n trÊn",
+      "menuHoatDong": "Khu vùc ho¹t ®éng|thµnh thÞ th«n trÊn",
       "entries": [
         {
           "kind": "lv",
@@ -249,8 +249,8 @@
         {
           "kind": "sinh_tu",
           "mapId": 355,
-          "menu": "§Êu Tr­êng Sinh Tö|Khu vùc ho¹t|thµnh thÞ th«n trÊn",
-          "pos": "Khu vùc ho¹t ®éng|thµnh thÞ th«n trÊn|"
+          "menu": "§Êu Tr­êng Sinh Tö|Khu vùc ho¹t ®éng|thµnh thÞ th«n trÊn",
+          "pos": ""
         },
         {
           "kind": "special",
@@ -263,20 +263,20 @@
             931,
             932
           ],
-          "menu": "ChiÕn Tr­êng ThÊt Thµnh §¹i ChiÕn|Khu vùc ho¹t|thµnh thÞ th«n trÊn",
-          "pos": "Khu vùc ho¹t ®éng|thµnh thÞ th«n trÊn|"
+          "menu": "ChiÕn Tr­êng ThÊt Thµnh §¹i ChiÕn|Khu vùc ho¹t ®éng|thµnh thÞ th«n trÊn",
+          "pos": ""
         },
         {
           "kind": "special",
           "mapId": 325,
-          "menu": "Tèng Kim Cao CÊp|Khu vùc ho¹t|thµnh thÞ th«n trÊn",
-          "pos": "Khu vùc ho¹t ®éng|thµnh thÞ th«n trÊn|POS|49312,101696,phe Tèng (T)|50240,98720,phe Kim (K)"
+          "menu": "Tèng Kim Cao CÊp|Khu vùc ho¹t ®éng|thµnh thÞ th«n trÊn",
+          "pos": "POS|49312,101696,phe Tèng (T)|50240,98720,phe Kim (K)"
         },
         {
           "kind": "special",
           "mapId": 323,
-          "menu": "Tèng Kim S¬ CÊp|Khu vùc ho¹t|thµnh thÞ th«n trÊn",
-          "pos": "Khu vùc ho¹t ®éng|thµnh thÞ th«n trÊn|POS|49312,101696,phe Tèng (T)|50240,98720,phe Kim (K)"
+          "menu": "Tèng Kim S¬ CÊp|Khu vùc ho¹t ®éng|thµnh thÞ th«n trÊn",
+          "pos": "POS|49312,101696,phe Tèng (T)|50240,98720,phe Kim (K)"
         }
       ]
     }
