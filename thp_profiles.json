@@ -2,156 +2,6 @@
   "remoteBaseUrl": "https://raw.githubusercontent.com/hopdaica/jx-auto-config/main/",
   "profiles": [
     {
-      "gameId": 999002,
-      "menuThanhThiGoc": "Thµnh thÞ",
-      "menuLuyenCongGoc": "B¶n ®å cÊp 8x",
-      "menuLuyenCongCoBan": "B¶n ®å cÊp 8x",
-      "menuHoatDong": "",
-      "entries": [
-        {
-          "kind": "lv",
-          "levelBracket": 20,
-          "mapIds": [
-            19,
-            7,
-            179
-          ]
-        },
-        {
-          "kind": "lv",
-          "levelBracket": 30,
-          "mapIds": [
-            193,
-            145,
-            170,
-            92,
-            22,
-            4,
-            6,
-            77
-          ]
-        },
-        {
-          "kind": "lv",
-          "levelBracket": 40,
-          "mapIds": [
-            21,
-            167,
-            23,
-            5
-          ]
-        },
-        {
-          "kind": "lv",
-          "levelBracket": 50,
-          "mapIds": [
-            182,
-            164,
-            38,
-            42,
-            24
-          ]
-        },
-        {
-          "kind": "lv",
-          "levelBracket": 60,
-          "mapIds": [
-            79,
-            56,
-            166,
-            114,
-            69,
-            94,
-            180
-          ]
-        },
-        {
-          "kind": "lv",
-          "levelBracket": 70,
-          "mapIds": [
-            319,
-            123,
-            206,
-            72,
-            169
-          ]
-        },
-        {
-          "kind": "lv",
-          "levelBracket": 80,
-          "mapIds": [
-            224,
-            320,
-            201,
-            10,
-            143,
-            151,
-            181,
-            198,
-            199,
-            202,
-            203,
-            204,
-            205,
-            207
-          ]
-        },
-        {
-          "kind": "special",
-          "mapIds": [
-            926,
-            927,
-            928,
-            929,
-            930,
-            931,
-            932
-          ],
-          "menu": "ThÊt Thµnh|",
-          "pos": ""
-        },
-        {
-          "kind": "special",
-          "mapIds": [
-            323,
-            324,
-            325
-          ],
-          "menu": "Tèng - Kim|",
-          "pos": "POS|49330,101942,phe Tèng (T)|50240,98720,phe Kim (K)"
-        },
-        {
-          "kind": "special",
-          "mapIds": [
-            336,
-            75,
-            93,
-            322,
-            321,
-            227,
-            225,
-            226,
-            340,
-            144,
-            124,
-            152,
-            875,
-            917,
-            918,
-            919,
-            920,
-            921,
-            922,
-            923,
-            924,
-            950
-          ],
-          "menu": "B¶n ®å cÊp 90|",
-          "pos": ""
-        }
-      ]
-    },
-    {
       "gameId": 999001,
       "menuThanhThiGoc": "thµnh thÞ th«n trÊn",
       "menuLuyenCongGoc": "khu vùc luyÖn c«ng",
@@ -280,6 +130,157 @@
           "kind": "special",
           "mapId": 1113,
           "menu": "Bang Héi Tranh|Khu vùc ho¹t|thµnh thÞ th«n trÊn",
+          "pos": ""
+        }
+      ]
+    },
+    {
+      "gameId": 999002,
+      "menuThanhThiGoc": "Thµnh thÞ",
+      "menuLuyenCongGoc": "B¶n ®å cÊp 8x",
+      "menuLuyenCongCoBan": "B¶n ®å cÊp 8x",
+      "menuHoatDong": "",
+      "entries": [
+        {
+          "kind": "lv",
+          "levelBracket": 20,
+          "mapIds": [
+            19,
+            7,
+            179
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 30,
+          "mapIds": [
+            193,
+            145,
+            170,
+            92,
+            22,
+            4,
+            6,
+            77
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 40,
+          "mapIds": [
+            21,
+            167,
+            23,
+            5
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 50,
+          "mapIds": [
+            182,
+            164,
+            38,
+            42,
+            24
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 60,
+          "mapIds": [
+            79,
+            56,
+            166,
+            114,
+            69,
+            94,
+            180
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 70,
+          "mapIds": [
+            319,
+            123,
+            206,
+            72,
+            169
+          ]
+        },
+        {
+          "kind": "lv",
+          "levelBracket": 80,
+          "mapIds": [
+            224,
+            320,
+            201,
+            10,
+            143,
+            151,
+            181,
+            198,
+            199,
+            202,
+            203,
+            204,
+            205,
+            207
+          ]
+        },
+        {
+          "kind": "special",
+          "mapIds": [
+            323,
+            324,
+            325
+          ],
+          "menu": "Tèng - Kim|",
+          "pos": "POS|49312,101696,phe Tèng|50240,98720,phe Kim"
+        },
+        {
+          "kind": "special",
+          "mapIds": [
+            926,
+            927,
+            928,
+            929,
+            930,
+            931,
+            932
+          ],
+          "menu": "ThÊt Thµnh|",
+          "pos": ""
+        },
+        {
+          "kind": "special",
+          "mapIds": [
+            336,
+            75,
+            93,
+            322,
+            321,
+            227,
+            225,
+            226,
+            340,
+            144,
+            124,
+            152,
+            875,
+            917,
+            918,
+            919,
+            920,
+            921,
+            922,
+            923,
+            924,
+            950,
+            1196
+          ],
+          "menu": "B¶n ®å cÊp 90|",
           "pos": ""
         }
       ]
